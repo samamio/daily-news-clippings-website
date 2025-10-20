@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import NewsCard from '@/components/NewsCard';
+import PayNowButton from '@/components/PayNowButton';
 import Head from 'next/head';
 
 interface NewsItem {
@@ -96,6 +97,11 @@ const HomePage = () => {
             max={todayForMaxDate} // Prevent selecting future dates
             className="w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-amber-500 focus:border-amber-500"
           />
+        </div>
+
+        <div className="max-w-md mx-auto mb-8">
+          <PayNowButton />
+          <p className="text-xs text-gray-500 mt-2 text-center">演示入口：跳转到新的支付引导页</p>
         </div>
 
         {loading && <p className="text-center text-gray-600">正在加载新闻...</p>}

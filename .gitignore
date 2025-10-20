@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+.dist/
+.next-static/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+
+# Local env files
+.env*
+!.env.d.ts
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+
+# Cloudflare/Build outputs
+.serverless/
+.vercel/
+wrangler.toml.local
+
+# Misc
+*.local
