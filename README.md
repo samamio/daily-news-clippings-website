@@ -29,6 +29,13 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Payment Guide
+
+For deployment, operations, local testing, analytics, and troubleshooting of the payment flow, see:
+- docs/payment-guide.md
+
+This guide covers environment variables, feature flags, mock adapter usage, deployment sequencing on Cloudflare Workers, webhook configuration, rollback instructions, analytics event taxonomy, monitoring expectations, and known risks with mitigations.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
